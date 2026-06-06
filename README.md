@@ -346,7 +346,3 @@ Data Analyst | Excel Dashboard Developer | AI/ML Enthusiast
 ---
 
 ## If you found this project useful, consider giving it a ⭐ on GitHub.
-
-![Excel](https://img.shields.io/badge/Tool-Microsoft%20Excel-green)
-![Dashboard](https://img.shields.io/badge/Project-Analytics%20Dashboard-blue)
-![Data Analyst](https://img.shields.io/badge/Role-Data%20Analyst-orange)
